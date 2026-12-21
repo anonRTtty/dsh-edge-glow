@@ -9,7 +9,8 @@ cancel included).
 ![dsh-edge-glow — idle on the left, running on the right](preview.png)
 
 <sub>Left: idle, the edge is clean. Right: `agent/status = running`, the light travels the whole
-frame. Same 2560×1440 window in both shots, scaled to 1470×1000.</sub>
+frame. Same 2560×1440 window in both shots, scaled to 1470×1000; the window content is
+pixelated in this preview.</sub>
 
 ```
 ┌──────────── DSH Host process (node) ─────────────┐        ┌──── helper process ────┐
