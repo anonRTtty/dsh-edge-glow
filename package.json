@@ -3,6 +3,16 @@
   "version": "0.3.2",
   "private": true,
   "description": "Apple-Intelligence-style flowing light around the native DeepSeek Harness window while an agent works.",
+  "license": "MIT",
+  "author": "anonRTtty",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/anonRTtty/dsh-edge-glow.git"
+  },
+  "homepage": "https://github.com/anonRTtty/dsh-edge-glow#readme",
+  "bugs": {
+    "url": "https://github.com/anonRTtty/dsh-edge-glow/issues"
+  },
   "type": "module",
   "main": "index.js",
   "exports": {
