@@ -650,7 +650,7 @@ export const SETTINGS_GROUPS = [
     key: 'diag',
     title: L('诊断', 'Diagnostics'),
     note: L(
-      '日志写在 $DSH_HOME/dsh-edge-glow/glow.log（本机是 C:\\Users\\Administrator\\.dsh\\dsh-edge-glow\\glow.log）。',
+      '日志写在 $DSH_HOME/dsh-edge-glow/glow.log。',
       'The log lives at $DSH_HOME/dsh-edge-glow/glow.log.',
     ),
     fields: [
