@@ -1,5 +1,7 @@
 # dsh-edge-glow
 
+**English** | [简体中文](README.zh-CN.md)
+
 Apple-Intelligence-style living light around the **whole native DSH window**: it runs along the
 OS window frame — title-bar edge, left, right, bottom and the rounded corners — not inside the
 web page. Idle is completely clean; the glow eases in when an agent starts working, keeps flowing
