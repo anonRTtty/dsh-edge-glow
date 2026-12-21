@@ -1,0 +1,8 @@
+{
+  "name": "dsh-edge-glow-overlay",
+  "productName": "dsh-edge-glow-overlay",
+  "private": true,
+  "description": "Transparent, click-through glow surface owned by the dsh-edge-glow plugin.",
+  "main": "main.js",
+  "version": "0.1.0"
+}

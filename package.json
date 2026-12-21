@@ -1,0 +1,52 @@
+{
+  "name": "dsh-edge-glow",
+  "version": "0.3.2",
+  "private": true,
+  "description": "Apple-Intelligence-style flowing light around the native DeepSeek Harness window while an agent works.",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./settings.js": "./settings.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "layer.js",
+    "client.js",
+    "settings.js",
+    "config.js",
+    "helper-process.js",
+    "native.js",
+    "cordis.patch.yml",
+    "helper/*",
+    "README.md"
+  ],
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "dsh-plugin",
+    "cordis",
+    "siri",
+    "glow",
+    "native-window"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.4"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-slots",
+        "@deepseek-ai/dsh-client-locale"
+      ]
+    }
+  }
+}

@@ -1,0 +1,28 @@
+# dsh-edge-glow bundle patch
+#
+# Inserted into the profile's loader layer when the bundle is installed.
+# Everything the plugin needs is native: the Host half drives Win32 through
+# koffi (bundled with DSH) and owns an Electron helper process, so there is no
+# Client module and no WebView involvement at all.
+#
+# Tune the visuals / timing from the profile's own cordis.patch.yml:
+#
+#   - id: dsh-edge-glow
+#     name: 'dsh-edge-glow'
+#     config:
+#       margin: 30          # DIP of canvas padding around the frame
+#       radius: null        # null = follow the window's DWM corner radius
+#       intensity: 1        # overall brightness
+#       energy: 1           # emissive strength while working
+#       saturation: 1       # 0 = monochrome, >1 = punchier colour
+#       flowSpeed: 0.3      # how fast the light travels along the perimeter
+#       cycles: 1.15        # how many colour cycles fit around the frame
+#       fadeInMs: 520
+#       fadeOutMs: 660
+#       busyPollMs: 56      # window-tracking cadence while lit
+#       keepAliveMs: 45000  # keep the helper process warm this long after a task
+#       electronPath: ''    # override the Electron binary used by the helper
+#       log: false          # write $DSH_HOME/dsh-edge-glow/glow.log
+- insert:
+    - id: dsh-edge-glow
+      name: 'dsh-edge-glow'
